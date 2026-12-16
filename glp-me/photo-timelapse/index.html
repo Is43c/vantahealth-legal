@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to make a progress photo timelapse on iPhone | GLP Me</title>
+<meta name="description" content="Turn two or more progress photos into a free timelapse on iPhone. Try the sample to see how to hide dates and weight changes before sharing.">
+<link rel="canonical" href="https://is43c.github.io/vantahealth-legal/glp-me/photo-timelapse/">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../guide.css">
+<style>
+.hero{grid-template-columns:1fr 1.14fr;gap:5%;padding-block:40px 64px}
+h1{font-size:clamp(40px,4.4vw,59px);line-height:1.06}
+figure{margin:0;background:white;border:1px solid #dce1eb;border-radius:26px;padding:20px;box-shadow:0 14px 48px #382a7810}
+figcaption{font-size:15px;font-weight:650;margin-bottom:14px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px}
+.frame{min-width:0;text-align:center;color:#fff;background:#18192c;border-radius:13px;overflow:hidden}
+.frame svg{width:100%;display:block}
+.caption{display:flex;flex-direction:column;justify-content:center;min-height:5.8em;font:600 clamp(11px,1.14vw,14px)/1.36 -apple-system,BlinkMacSystemFont,sans-serif;padding:4px 1px}
+label{display:flex;align-items:center;justify-content:space-between;min-height:46px;cursor:pointer;font-size:16px}
+label+label{border-top:1px solid #ececf4}
+input{appearance:none;margin:0;width:44px;height:26px;border-radius:16px;background:#707786;padding:3px;cursor:pointer}
+input:checked{background:#5843d7}
+input:before{display:block;content:"";width:20px;height:20px;background:white;border-radius:50%}
+input:checked:before{transform:translateX(18px)}
+input:focus-visible{outline:3px solid #273678;outline-offset:3px}
+.note{font-size:14px;margin-top:8px}
+.hero .note{font-size:14px}
+@media(max-width:840px){.hero{grid-template-columns:1fr;gap:28px;padding-block:24px 40px}figure{padding:14px}.caption{font-size:clamp(11px,3vw,14px)}.cta{margin-top:18px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="../"><img src="../icon.png" width="42" height="42" alt="">GLP Me</a><a href="../support/">Support</a></header>
+<main>
+<section class="hero">
+<div>
+<span class="eyebrow">Free in GLP Me for iPhone</span>
+<h1>Make a timelapse from your progress photos</h1>
+<p>Already have a few months of photos on your phone? Pick your first and most recent shots. You can show how much time passed and keep the dates and your weight change off the video.</p>
+<a class="cta" href="https://apps.apple.com/app/apple-store/id6792532085?pt=128972303&amp;ct=glpm_time_2612&amp;mt=8">Get GLP Me on the App Store ↗</a>
+</div>
+<figure id="demo" hidden>
+<figcaption>Try the captions on three sample frames</figcaption>
+<div class="strip" aria-live="polite" aria-atomic="true"></div>
+<label>Show day count<input type="checkbox" role="switch" checked id="days"></label>
+<label>Show dates<input type="checkbox" role="switch" id="dates"></label>
+<label>Show weight change<input type="checkbox" role="switch" id="change"></label>
+<p class="note">This example uses illustrations and fictional entries. No photo upload needed.</p>
+</figure>
+</section>
+<section aria-label="How to make a video">
+<div class="entry"><h2>1. Choose your photos</h2><p>Open <strong>Progress → Photo timelapse → Add photos</strong> and choose at least two images. To try it without using personal photos, take two pictures of an object on your desk.</p></div>
+<div class="entry"><h2>2. Check the dates</h2><p>Tap a date to correct it, especially if you saved an old photo from a message. Choose <strong>All</strong> to include older pictures. The earliest photo you include becomes Day 1.</p></div>
+<div class="entry"><h2>3. Pick what appears</h2><p>For day numbers alone, leave <strong>Show day count</strong> on and the other two switches off. Weight change needs at least two weight entries in the selected period by the time of that photo.</p></div>
+<div class="entry"><h2>4. Watch it first</h2><p>Tap <strong>Preview video</strong>. Check the background of each photo for anything you want to keep private. Close the preview to make changes, or tap <strong>Share video</strong> when you’re ready. You can also keep it to yourself.</p></div>
+<div class="entry"><h2>Where do the photos go?</h2><p>GLP Me saves the photos in the app on your device. Exported app backups include them. Depending on your settings, iCloud may sync app data. <a href="../privacy/">Read about privacy</a>.</p></div>
+<nav aria-label="More guides"><a href="../">GLP Me for iPhone →</a><a href="../printable-shot-log/">Printable shot log →</a></nav>
+</section></main>
+<footer><a href="../privacy/">Privacy</a><a href="../terms/">Terms of use</a></footer>
+<script>
+const demo = document.getElementById('demo');
+const frames = [
+  [1,'Mar 1, 2026','',42,2],
+  [31,'Mar 31, 2026','Lost 1.5 lb',69,4],
+  [90,'May 29, 2026','Lost 3.0 lb',101,7]
+];
+function sprout(height, leaves, index) {
+  const shapes = Array.from({length:leaves},(_,n)=>{
+    const y=129-height*(n+1)/leaves;
+    const size=1.04-.38*n/leaves;
+    return '<g transform="translate(60 '+y+') scale('+((n%2?-1:1)*size+' '+size)+')"><path fill="'+(n%2?'#176351':'#338567')+'" d="M0 2Q8-24 40-19Q33 8 0 2"/><path stroke="#99c892" stroke-width="1.2" d="M1 1L30-15"/></g>';
+  }).join('');
+  return '<svg viewBox="0 0 120 168" aria-hidden="true"><rect width="120" height="168" fill="'+['#eeeafd','#e2eafc','#d9eee5'][index]+'"/><circle cx="90" cy="27" r="15" fill="#ffdf97"/><path d="M0 135H120V168H0Z" fill="#f3e5d9"/><ellipse cx="61" cy="151" rx="36" ry="5" fill="#decec4"/><path stroke="#23634f" stroke-width="3" d="M60 130v-'+height+'"/>'+shapes+'<path fill="#c56043" d="M34 117H86L79 150H41Z"/><path fill="#ec8d64" d="M31 112H89V122H31Z"/><path fill="#dd7652" d="M39 122H60V150H43Z"/></svg>';
+}
+demo.querySelector('.strip').innerHTML=frames.map((f,i)=>'<div class="frame">'+sprout(f[3],f[4],i)+'<div class="caption"></div></div>').join('');
+function update() {
+  const enabled = id => document.getElementById(id).checked;
+  demo.querySelectorAll('.caption').forEach((caption,i)=>{
+    const [day,date,weight]=frames[i];
+    const lines=[enabled('dates')&&date,enabled('days')&&'Day '+day,enabled('change')&&weight].filter(Boolean);
+    caption.replaceChildren(...lines.map(line=>{const span=document.createElement('span'); span.textContent=line; return span;}));
+  });
+}
+demo.addEventListener('change',update);
+update();
+demo.hidden=false;
+</script>
+</body></html>
