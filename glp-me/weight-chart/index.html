@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Share a GLP-1 weight chart without exact weights | GLP Me</title><meta name="description" content="Try a sample chart and see how to share weight changes on iPhone while leaving out exact weights, medication names and doses.">
+<link rel="canonical" href="https://is43c.github.io/vantahealth-legal/glp-me/weight-chart/"><link rel="icon" href="../icon.png"><link rel="stylesheet" href="../guide.css">
+<meta property="og:title" content="Share a GLP-1 weight chart without exact weights | GLP Me">
+<meta property="og:description" content="Try a sample chart and see how to share weight changes on iPhone while leaving out exact weights, medication names and doses.">
+<meta property="og:url" content="https://is43c.github.io/vantahealth-legal/glp-me/weight-chart/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GLP Me">
+<meta property="og:image" content="https://is43c.github.io/vantahealth-legal/glp-me/screens/03-Progress.jpg">
+<meta name="apple-itunes-app" content="app-id=6792532085">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Share a GLP-1 weight chart without exact weights | GLP Me", "url": "https://is43c.github.io/vantahealth-legal/glp-me/weight-chart/", "description": "Try a sample chart and see how to share weight changes on iPhone while leaving out exact weights, medication names and doses.", "inLanguage": "en-US", "image": "https://is43c.github.io/vantahealth-legal/glp-me/screens/03-Progress.jpg"}</script>
+</head><body>
+<header><a class="brand" href="../"><img src="../icon.png" width="42" height="42" alt="">GLP Me</a><a href="../support/">Support</a></header>
+<main><section class="hero"><div><span class="eyebrow">Free weight chart · iPhone</span>
+<h1>Share the trend. Keep your weight private.</h1>
+<p>Want to show a friend how your weight has changed without sharing your starting weight? Preview the chart in GLP Me and decide which numbers to include.</p>
+<a class="cta" href="https://apps.apple.com/app/apple-store/id6792532085?pt=128972303&amp;ct=glpm_chart_2612&amp;mt=8">Get GLP Me on the App Store ↗</a></div>
+<aside><div class="try-chart"><span class="eyebrow">Try it with sample data</span>
+<svg viewBox="0 0 280 155" role="img" aria-labelledby="chart-title"><title id="chart-title">A fictional four-week trend, down 3 lb overall</title>
+<g stroke="#e9e7f3"><path d="M12 34H268 M12 74H268 M12 114H268"/></g>
+<path d="M14 37 L78 72 L141 57 L204 92 L266 111" stroke="#5444bf" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<g fill="#5444bf"><circle cx="14" cy="37" r="4"/><circle cx="78" cy="72" r="4"/><circle cx="141" cy="57" r="4"/><circle cx="204" cy="92" r="4"/><circle cx="266" cy="111" r="4"/></g>
+<g fill="#322b55" font-size="14"><text x="9" y="20" id="start">0 lb</text><text x="270" y="93" text-anchor="end" id="end">−3 lb</text><text x="9" y="146">Nov 1</text><text x="270" y="146" text-anchor="end">Nov 29</text></g></svg>
+<div id="toggle" hidden><label><input id="exact" type="checkbox"> Include exact weights</label></div>
+<p class="fine" id="caption" aria-live="polite">Dates and changes are visible. Exact weights are hidden.</p></div></aside></section>
+<section aria-label="Steps for sharing a weight chart">
+<div class="entry"><h2>1. Pick a date range</h2><p>Open <strong>Progress → Weight trend</strong>. Select a period with at least two weight entries. Tap <strong>Preview &amp; share chart</strong>.</p></div>
+<div class="entry"><h2>2. Check the details</h2><p>Leave <strong>Include exact weights</strong> off to show the change in pounds. If you have dose entries, leave <strong>Include medication and doses</strong> off to keep them out of the image. Dates and weight changes still appear.</p></div>
+<div class="entry"><h2>3. Review the image</h2><p>Check the preview before tapping <strong>Share chart</strong>. You can close it without sending anything. Once you share an image, the recipient can save a copy.</p></div>
+<div class="entry"><h2>Prefer photos?</h2><p>You can also <a href="../photo-timelapse/">make a timelapse from existing photos</a> and choose whether to include dates or weight changes. Both tools are free.</p></div>
+<nav aria-label="More guides"><a href="../shot-tracker/">Shot history →</a><a href="../#screens">See the app →</a></nav></section>
+<script>
+const exact=document.getElementById('exact');
+function refresh(){
+  document.getElementById('start').textContent=exact.checked?'180 lb':'0 lb';
+  document.getElementById('end').textContent=exact.checked?'177 lb':'−3 lb';
+  document.getElementById('caption').textContent=exact.checked?'Exact weights and dates are visible.':'Dates and changes are visible. Exact weights are hidden.';
+}
+document.getElementById('toggle').hidden=false;
+exact.addEventListener('change',refresh);refresh();
+</script></main>
+<footer><a href="../privacy/">Privacy</a><a href="../terms/">Terms of use</a><a href="../">GLP Me for iPhone</a></footer>
+</body></html>
