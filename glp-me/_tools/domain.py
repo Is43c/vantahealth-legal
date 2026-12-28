@@ -19,6 +19,7 @@ if not (url.scheme == 'https' and url.hostname and not url.query and not url.fra
 for file in sorted(root.rglob('*')):
     if file.suffix in ('.html', '.css', '.js', '.xml', '.json', '.txt'):
         source = file.read_text(encoding='utf-8')
-        if old in source:
-            file.write_text(source.replace(old, new), encoding='utf-8')
+        result = source.replace(old, new).replace(old.split('://')[1], new.split('://')[1])
+        if result != source:
+            file.write_text(result, encoding='utf-8')
             print(file.relative_to(root))
