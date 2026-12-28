@@ -64,7 +64,7 @@ aside{padding:24px;border-radius:20px;background:var(--pale);font-size:16px;marg
 aside h2{margin:0 0 10px;font-size:22px}aside p{margin:0}
 table{border-collapse:collapse;font-size:16px;width:100%;table-layout:fixed;text-align:left;overflow-wrap:anywhere}
 th,td{padding:12px 8px;border-bottom:1px solid var(--line)}
-thead,td:last-child{background:var(--pale)}
+thead,td:nth-child(2){background:var(--pale)}
 caption{text-align:left;font-size:15px;color:var(--body);margin-bottom:12px}
 @media(max-width:960px){
 .float{padding:10px;gap:7px}.one{right:-9%}.two{left:-6%}.copy p{font-size:18px}
