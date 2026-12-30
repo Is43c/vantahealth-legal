@@ -7,7 +7,7 @@ header .cta{padding:11px 18px}
 .eyebrow{text-transform:uppercase;letter-spacing:.09em;font-size:12px}
 .intro{padding-block:26px 30px}.intro p{font-size:18px}
 h1{font-size:clamp(38px,4.3vw,62px);font-weight:650;margin:12px 0 16px}
-em{font-family:Georgia,serif;color:#563abe;font-weight:400}
+em{margin-left:.1em;font-family:Georgia,serif;color:#563abe;font-weight:400}
 #maker{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0, 1.18fr);gap:6%;align-items:start}
 .controls,.result{min-width:0}
 .line,.check,.actions,.app-intro{display:flex;align-items:center;justify-content:space-between;gap:10px}

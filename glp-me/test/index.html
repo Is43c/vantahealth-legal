@@ -1,28 +1,69 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Help test GLP Me on iPhone | Volunteer for a shot log test</title><meta name="description" content="Try one task in the free iPhone app and tell the developer where you tapped first. No interview or personal health records needed.">
+<title>Help test GLP Me on iPhone | Volunteer for a shot log test</title><meta name="description" content="Tap an example GLP Me screen to show where you would look for your last injection site. No download or health details needed.">
 <link rel="canonical" href="https://is43c.github.io/vantahealth-legal/glp-me/test/"><link rel="icon" href="../icon.png"><link rel="stylesheet" href="../guide.css">
 <meta property="og:title" content="Help test GLP Me on iPhone | Volunteer for a shot log test">
-<meta property="og:description" content="Try one task in the free iPhone app and tell the developer where you tapped first. No interview or personal health records needed.">
+<meta property="og:description" content="Tap an example GLP Me screen to show where you would look for your last injection site. No download or health details needed.">
 <meta property="og:url" content="https://is43c.github.io/vantahealth-legal/glp-me/test/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GLP Me">
 <meta property="og:image" content="https://is43c.github.io/vantahealth-legal/glp-me/icon.png">
 <meta name="apple-itunes-app" content="app-id=6792532085">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Help test GLP Me on iPhone | Volunteer for a shot log test", "url": "https://is43c.github.io/vantahealth-legal/glp-me/test/", "description": "Try one task in the free iPhone app and tell the developer where you tapped first. No interview or personal health records needed.", "inLanguage": "en-US", "image": "https://is43c.github.io/vantahealth-legal/glp-me/icon.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Help test GLP Me on iPhone | Volunteer for a shot log test", "url": "https://is43c.github.io/vantahealth-legal/glp-me/test/", "description": "Tap an example GLP Me screen to show where you would look for your last injection site. No download or health details needed.", "inLanguage": "en-US", "image": "https://is43c.github.io/vantahealth-legal/glp-me/icon.png"}</script>
+<link rel="stylesheet" href="./task.css">
+<script src="./task.js" defer></script>
 </head><body>
-<header><a class="brand" href="../"><img src="../icon.png" width="42" height="42" alt="">GLP Me</a><a href="../support/">Support</a></header>
-<main><section class="hero"><div><span class="eyebrow">GLP Me · iPhone usability test</span>
-<h1 class="trial">Where would you look for your last shot?</h1>
-<p>We’re looking for up to 50 adults to try one small task on an iPhone. Imagine you want to check where you gave yourself your last shot. Open GLP Me and see where you’d tap first.</p>
+<header><a class="brand" href="../"><img src="../icon.png" width="38" height="38" alt="">GLP Me</a><a href="../support/">Support</a></header>
+<main>
+<section class="trial-grid">
+<div>
+<span class="eyebrow">GLP Me · One-tap test for adults</span>
+<h1>Where would you look for your last shot?</h1>
+<p class="lead">Imagine you want to check which side you used last time. Tap where you’d look first on this sample screen.</p>
+<p class="fine note">No download required. Your tap stays in this tab. You decide whether to email your feedback.</p>
+</div>
+<div class="screen">
+<button id="phone" type="button" aria-label="Choose where you would tap on Today. For a text alternative, choose from the list." disabled>
+<img src="../screens/01-Today.jpg" width="598" height="1300" alt="GLP Me Today with date, nutrition, hydration, meals, Today, Dose, Progress, G and plus button">
+</button>
+</div>
+<div class="answer" id="answer">
+<div id="interactive" hidden>
+<label for="choice">Or choose from the list</label>
+<select id="choice">
+<option value="">Where would you tap?</option>
+<option value="0">Today tab</option>
+<option value="1">Dose tab</option>
+<option value="2">Progress tab</option>
+<option value="3">G assistant</option>
+<option value="4">Plus button</option>
+<option value="5">Calendar or date</option>
+<option value="6">Nutrition</option>
+<option value="7">Hydration or fiber</option>
+<option value="8">Meals</option>
+<option value="9">Profile</option>
+<option value="10">Share</option>
+<option value="11">Somewhere else</option>
+<option value="12">I’m not sure</option>
+</select>
+<div id="reply" hidden>
+<h2 id="picked" tabindex="-1"></h2>
+<p class="fine">Check the selection above. Change it if needed. No response has been sent.</p>
+<a class="cta" id="compose" href="mailto:glpmeapp@gmail.com">Open email draft ↗</a>
+<p class="fine note">Prefer to reply where you saw the invitation? You can copy the sentence above. Please leave out personal health details.</p>
+<button type="button" id="reset">Start over</button>
+</div></div>
+<noscript><p>Look at the sample and tell us what you’d tap first. <a href="mailto:glpmeapp@gmail.com?subject=GLP%20Me%20iPhone%20test">Write an email ↗</a></p></noscript>
+</div>
+</section>
+<section aria-label="How it works">
+<div class="entry" id="in-app"><h2>Prefer to try the app?</h2><div><p>Open GLP Me on your iPhone. Think about where you’d look for your last injection site. Stop after your first tap. There’s no need to log a dose or change a reminder.</p>
 <a class="cta" href="https://apps.apple.com/app/apple-store/id6792532085?pt=128972303&amp;ct=glpm_test_2612&amp;mt=8">Get GLP Me free on iPhone ↗</a>
-<p class="fine note">Already have the app? Open it and try the task now. You can stop after the first tap.</p></div>
-<aside><div class="sample"><span class="eyebrow">After you try it</span><h2>Tell us in one sentence</h2><p>“I first tapped ____ because I expected to find ____.”</p><a class="cta" href="mailto:glpmeapp@gmail.com?subject=GLP%20Me%20iPhone%20test&amp;body=I%20first%20tapped%20____%20because%20I%20expected%20to%20find%20____.">Email my feedback ↗</a></div></aside></section>
-<section aria-label="How it works"><div class="entry"><h2>Can I try it without a shot history?</h2><p>Yes. We want to know where you’d look. You don’t need to add a dose or change a reminder. If you get stuck, tell us what you looked for.</p></div>
+<p class="note"><a href="mailto:glpmeapp@gmail.com?subject=GLP%20Me%20iPhone%20test&amp;body=In%20the%20app%2C%20I%20first%20tapped%20____%20because%20I%20expected%20to%20find%20____.">Email feedback about the app ↗</a></p></div></div>
 <div class="entry"><h2>How do I skip Plus?</h2><p>Near the end of setup, tap <strong>See Plus options</strong>, then <strong>Continue with free tracker</strong>. This finishes setup without starting a subscription.</p></div>
 <div class="entry"><h2>What stays private?</h2><p>Please leave out health information, medication names, photos and screenshots. Your email app opens with an editable sentence. Only send it if you’re comfortable sharing your email address with the developer for this test.</p></div>
-<div class="entry"><h2>Who can help?</h2><p>Anyone 18 or older with a compatible iPhone. No interview, review, public post or subscription required. Participating doesn’t reserve a code or guarantee a free year of Plus.</p></div>
+<div class="entry"><h2>Who can help?</h2><p>Anyone 18 or older can try the sample in a browser. The app itself requires a compatible iPhone. No interview, review, public post or subscription required.</p></div>
 <div class="entry"><h2>Prefer to write directly?</h2><p>Email <a href="mailto:glpmeapp@gmail.com">glpmeapp@gmail.com</a> with the subject “GLP Me iPhone test”. We’ll only use your email to respond about this test. You can stop at any time.</p></div>
 <nav aria-label="More"><a href="../#screens">See all four screens →</a><a href="../weight-chart/">Make a weight chart →</a></nav></section></main>
 <footer><a href="../privacy/">Privacy</a><a href="../terms/">Terms of use</a><a href="../">GLP Me for iPhone</a></footer>
