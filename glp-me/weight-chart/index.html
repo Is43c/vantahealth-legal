@@ -1,45 +1,59 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Share a GLP-1 weight chart without exact weights | GLP Me</title><meta name="description" content="Try a sample chart and see how to share weight changes on iPhone while leaving out exact weights, medication names and doses.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Free weight chart maker for GLP-1 progress | GLP Me</title><meta name="description" content="Make a weight progress chart in pounds or kilograms. Save a PNG without dates or exact weights. No account, app download or subscription required.">
 <link rel="canonical" href="https://is43c.github.io/vantahealth-legal/glp-me/weight-chart/"><link rel="icon" href="../icon.png"><link rel="stylesheet" href="../guide.css">
-<meta property="og:title" content="Share a GLP-1 weight chart without exact weights | GLP Me">
-<meta property="og:description" content="Try a sample chart and see how to share weight changes on iPhone while leaving out exact weights, medication names and doses.">
+<meta property="og:title" content="Free weight chart maker for GLP-1 progress | GLP Me">
+<meta property="og:description" content="Make a weight progress chart in pounds or kilograms. Save a PNG without dates or exact weights. No account, app download or subscription required.">
 <meta property="og:url" content="https://is43c.github.io/vantahealth-legal/glp-me/weight-chart/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GLP Me">
 <meta property="og:image" content="https://is43c.github.io/vantahealth-legal/glp-me/screens/03-Progress.jpg">
 <meta name="apple-itunes-app" content="app-id=6792532085">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Share a GLP-1 weight chart without exact weights | GLP Me", "url": "https://is43c.github.io/vantahealth-legal/glp-me/weight-chart/", "description": "Try a sample chart and see how to share weight changes on iPhone while leaving out exact weights, medication names and doses.", "inLanguage": "en-US", "image": "https://is43c.github.io/vantahealth-legal/glp-me/screens/03-Progress.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Free weight chart maker for GLP-1 progress | GLP Me", "url": "https://is43c.github.io/vantahealth-legal/glp-me/weight-chart/", "description": "Make a weight progress chart in pounds or kilograms. Save a PNG without dates or exact weights. No account, app download or subscription required.", "inLanguage": "en-US", "image": "https://is43c.github.io/vantahealth-legal/glp-me/screens/03-Progress.jpg"}</script>
+<link rel="stylesheet" href="./maker.css">
+<script src="./maker.js" defer></script>
 </head><body>
-<header><a class="brand" href="../"><img src="../icon.png" width="42" height="42" alt="">GLP Me</a><a href="../support/">Support</a></header>
-<main><section class="hero"><div><span class="eyebrow">Free weight chart · iPhone</span>
-<h1>Share the trend. Keep your weight private.</h1>
-<p>Want to show a friend how your weight has changed without sharing your starting weight? Preview the chart in GLP Me and decide which numbers to include.</p>
-<a class="cta" href="https://apps.apple.com/app/apple-store/id6792532085?pt=128972303&amp;ct=glpm_chart_2612&amp;mt=8">Get GLP Me on the App Store ↗</a></div>
-<aside><div class="try-chart"><span class="eyebrow">Try it with sample data</span>
-<svg viewBox="0 0 280 155" role="img" aria-labelledby="chart-title"><title id="chart-title">A fictional four-week trend, down 3 lb overall</title>
-<g stroke="#e9e7f3"><path d="M12 34H268 M12 74H268 M12 114H268"/></g>
-<path d="M14 37 L78 72 L141 57 L204 92 L266 111" stroke="#5444bf" fill="none" stroke-width="3" stroke-linejoin="round"/>
-<g fill="#5444bf"><circle cx="14" cy="37" r="4"/><circle cx="78" cy="72" r="4"/><circle cx="141" cy="57" r="4"/><circle cx="204" cy="92" r="4"/><circle cx="266" cy="111" r="4"/></g>
-<g fill="#322b55" font-size="14"><text x="9" y="20" id="start">0 lb</text><text x="270" y="93" text-anchor="end" id="end">−3 lb</text><text x="9" y="146">Nov 1</text><text x="270" y="146" text-anchor="end">Nov 29</text></g></svg>
-<div id="toggle" hidden><label><input id="exact" type="checkbox"> Include exact weights</label></div>
-<p class="fine" id="caption" aria-live="polite">Dates and changes are visible. Exact weights are hidden.</p></div></aside></section>
-<section aria-label="Steps for sharing a weight chart">
-<div class="entry"><h2>1. Pick a date range</h2><p>Open <strong>Progress → Weight trend</strong>. Select a period with at least two weight entries. Tap <strong>Preview &amp; share chart</strong>.</p></div>
+<header><a class="brand" href="../"><img src="../icon.png" width="36" height="36" alt="">GLP Me</a><a class="cta" href="https://apps.apple.com/app/apple-store/id6792532085?pt=128972303&amp;ct=glpm_chart_2612&amp;mt=8">Get the iPhone app ↗</a></header>
+<main>
+<section class="intro">
+<span class="eyebrow">Free weight chart maker</span>
+<h1>Show the trend. <em>Keep the numbers private.</em></h1>
+<p>Turn your weigh-ins into a picture without sharing your starting weight, current weight or dates.</p>
+</section>
+<noscript><section>Turn on JavaScript to use the chart maker, or follow the iPhone instructions below.</section></noscript>
+<section id="maker" aria-label="Weight chart maker" hidden>
+<div class="controls">
+<div class="line"><label for="weights">Your weigh-ins</label>
+<select id="units" aria-label="Unit of your entries"><option value="lb">Pounds (lb)</option><option value="kg">Kilograms (kg)</option></select></div>
+<p class="fine" id="hint">Enter 2–365 weights, oldest first. Use a space or a new line between numbers. Choose the unit you entered.</p>
+<textarea id="weights" placeholder="Example&#10;180.2  179.6  180  178.5" rows="3" maxlength="4096" autocomplete="off" autocorrect="off" spellcheck="false" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" aria-describedby="hint error"></textarea>
+<div class="line"><span id="count">Showing sample data</span><button type="button" id="clear" disabled>Clear entries</button></div>
+<p id="error" role="alert"></p>
+<label class="check"><input type="checkbox" id="amount" checked>Show total change</label>
+<label class="check"><input type="checkbox" id="credit">Include “Made with GLP Me”</label>
+<p class="fine privacy">This page draws the chart in your browser. It doesn’t save or send entries to GLP Me. Clear the box when you’re done, especially on a shared device.</p>
+</div>
+<div class="result">
+<canvas id="plot" width="1200" height="900" role="img" aria-label="Weight change preview"></canvas>
+<p id="status" class="fine" aria-live="polite"></p>
+<div class="actions"><button id="save" type="button" disabled>Save PNG ↓</button><button id="send" type="button" hidden>Share image ↗</button></div>
+<p class="fine" id="feedback" role="status"></p>
+</div>
+</section>
+<section class="app-intro">
+<div><h2>Want to log as you go?</h2><p>GLP Me for iPhone saves your weight history and can import weight from Apple Health. Charts and manual entries are free. You’ll need to add your entries separately in the app.</p></div>
+<a class="cta" href="https://apps.apple.com/app/apple-store/id6792532085?pt=128972303&amp;ct=glpm_chart_2612&amp;mt=8">Download GLP Me ↗</a></section>
+<section aria-label="Using your chart"><div class="entry"><h2>What does the line show?</h2><p>Each point represents one entry. Points are evenly spaced, even if the time between weigh-ins varies. The change is your last entry minus your first, rounded to two decimal places. Switching units changes the label only. Use one unit throughout.</p></div>
+<div class="entry"><h2>What will others see?</h2><p>The image shows the shape of the trend and, if selected, the total change and a credit to GLP Me. Someone who knows your starting weight could use the change to work out your latest weight. Turn off both options for a chart with just the trend. Review the preview before sending a copy.</p></div>
+<h2 class="guide-title">How to share a GLP-1 weight chart from the iPhone app</h2>
+<div class="entry"><h2>1. Pick a date range</h2><p>In GLP Me, open <strong>Progress → Weight trend</strong>. Select a period with at least two weight entries. Tap <strong>Preview &amp; share chart</strong>.</p></div>
 <div class="entry"><h2>2. Check the details</h2><p>Leave <strong>Include exact weights</strong> off to show the change in pounds. If you have dose entries, leave <strong>Include medication and doses</strong> off to keep them out of the image. Dates and weight changes still appear.</p></div>
 <div class="entry"><h2>3. Review the image</h2><p>Check the preview before tapping <strong>Share chart</strong>. You can close it without sending anything. Once you share an image, the recipient can save a copy.</p></div>
 <div class="entry"><h2>Prefer photos?</h2><p>You can also <a href="../photo-timelapse/">make a timelapse from existing photos</a> and choose whether to include dates or weight changes. Both tools are free.</p></div>
-<nav aria-label="More guides"><a href="../shot-tracker/">Shot history →</a><a href="../#screens">See the app →</a></nav></section>
-<script>
-const exact=document.getElementById('exact');
-function refresh(){
-  document.getElementById('start').textContent=exact.checked?'180 lb':'0 lb';
-  document.getElementById('end').textContent=exact.checked?'177 lb':'−3 lb';
-  document.getElementById('caption').textContent=exact.checked?'Exact weights and dates are visible.':'Dates and changes are visible. Exact weights are hidden.';
-}
-document.getElementById('toggle').hidden=false;
-exact.addEventListener('change',refresh);refresh();
-</script></main>
+<nav aria-label="More guides"><a href="../shot-tracker/">Shot history →</a><a href="../#screens">See the app →</a><a href="../best-free-glp-1-trackers/">Compare free trackers →</a></nav></section>
+</main>
 <footer><a href="../privacy/">Privacy</a><a href="../terms/">Terms of use</a><a href="../">GLP Me for iPhone</a></footer>
 </body></html>
