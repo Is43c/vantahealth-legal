@@ -20,6 +20,19 @@ p{color:#444e64}
 .hero p,.lead{font-size:clamp(19px,2vw,24px);line-height:1.45;max-width:450px}
 .button{display:inline-block;border-radius:100px;padding:15px 24px;background:#101524;color:white;text-decoration:none;font-weight:600;margin-top:12px}
 .button:hover{background:#214bd0;text-decoration:none}
+.compare-link{display:inline-block;font-size:16px;font-weight:600}
+.plans{width:100%;border-collapse:collapse;font-size:clamp(14px,2vw,17px);line-height:1.35;text-align:left}
+.plans caption{caption-side:bottom;text-align:left;color:#505c74;font-size:14px;padding-top:12px}
+.plans :is(th,td){padding:14px 10px;border-bottom:1px solid #d7ddea}
+.plans thead{color:#404c65}
+.plans tbody tr:first-child{background:#e5ecff;color:#15389a;font-weight:600}
+@media(max-width:550px){
+ .plans :is(th,td){padding:11px 4px;overflow-wrap:anywhere}
+ .plans th:first-child{width:34%}
+ .plans th:nth-child(2){width:15%}
+ .plans th:nth-child(3){width:24%}
+ .plans th:nth-child(4){width:27%}
+}
 .hero .note,aside,footer{font-size:14px;color:#505c74}
 .stage{position:relative;aspect-ratio:1/1.12;background:radial-gradient(circle at 30% 65%,#edf5ff,#afc8ff 56%,#7a9fff);overflow:hidden;border-radius:34px}
 .stage img,.story img{width:44%;border-radius:14% / 6.5%;box-shadow:0 20px 42px #10245240;border:4px solid #070910}
