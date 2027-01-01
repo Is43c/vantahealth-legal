@@ -1,0 +1,55 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(1120px,90%);background:#f7f8fc;color:#101524;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+a{color:#214bd0;text-underline-offset:4px}
+a:hover{text-decoration:underline}
+header,.brand,footer,nav{display:flex;align-items:center;gap:24px}
+header,footer{padding:22px 0;font-size:15px}
+header a,.brand,nav a,.cards a{text-decoration:none;color:inherit;font-weight:550}
+.brand{font-size:23px;font-weight:730;letter-spacing:-1px;margin-right:auto;gap:10px}
+.brand img{border-radius:10px}
+section,article,footer{border-top:1px solid #d7ddea;padding:64px 0}
+.hero,.story,.tool{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+.hero{padding:36px 0 60px}
+small{font-size:12px;letter-spacing:1.5px;font-weight:700;color:#214bd0;text-transform:uppercase}
+h1,h2,h3,strong{letter-spacing:-.05em;line-height:1.07;text-wrap:balance;margin:18px 0}
+h1{font-size:clamp(38px,6vw,76px)}
+.hero h1{font-size:clamp(62px,8vw,108px);line-height:.97;letter-spacing:-.075em}
+em{font-family:Georgia,serif;color:#2454ed;font-weight:400}
+h2{font-size:clamp(32px,4vw,48px);margin-bottom:30px}
+p{color:#444e64}
+.hero p,.lead{font-size:clamp(19px,2vw,24px);line-height:1.45;max-width:450px}
+.button{display:inline-block;border-radius:100px;padding:15px 24px;background:#101524;color:white;text-decoration:none;font-weight:600;margin-top:12px}
+.button:hover{background:#214bd0;text-decoration:none}
+.hero .note,aside,footer{font-size:14px;color:#505c74}
+.stage{position:relative;aspect-ratio:1/1.12;background:radial-gradient(circle at 30% 65%,#edf5ff,#afc8ff 56%,#7a9fff);overflow:hidden;border-radius:34px}
+.stage img,.story img{width:44%;border-radius:14% / 6.5%;box-shadow:0 20px 42px #10245240;border:4px solid #070910}
+.stage img{position:absolute;left:48%;top:15%;transform:rotate(8deg)}
+.stage img+img{left:12%;top:7%;transform:rotate(-6deg)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cards>*{padding:28px;background:white;border:1px solid #dce2ef;border-radius:22px;color:#444e64}
+.cards a:hover{border-color:#2454ed;text-decoration:none}
+strong,h3{display:block;color:#101524;font-size:25px;letter-spacing:-.035em;line-height:1.17;margin:0 0 14px}
+.cards a strong{margin:26px 0 0}
+.story{grid-template-columns:1fr 2fr}
+.story img{width:min(230px,90%);justify-self:center}
+.tool{background:#142043;color:white;border-radius:28px;padding:5%}
+.tool p,.tool small{color:#c1d5ff}
+form{padding:24px;background:#ffffff10;border-radius:18px}
+label{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+input{font:inherit;color:#101524;border:none;border-radius:8px;padding:8px;width:40%}
+output{display:block;font-size:25px;font-weight:650;letter-spacing:-.03em}
+article{max-width:760px;margin:auto;font-size:19px}
+.lead{max-width:none}
+aside{border-left:3px solid #2454ed;padding:14px 20px;background:#eaf0ff}
+article h2{font-size:clamp(28px,4vw,38px);margin:46px 0 16px}
+ol{list-style:none;padding:0;counter-reset:rank}
+li{padding:24px 22px 20px 76px;counter-increment:rank;position:relative;border-bottom:1px solid #d7ddea}
+li:first-child{background:white;border-radius:20px;border:1px solid #c8d6ff}
+li:before{content:counter(rank);position:absolute;left:18px;width:40px;line-height:40px;text-align:center;background:#dce5fa;border-radius:50%;font-weight:700}
+li:first-child:before{background:#2454ed;color:white}
+li p{margin:0}
+details{font-size:16px;margin-top:40px}
+details a{display:block;margin-top:8px}
+summary{cursor:pointer;font-weight:600}
+footer{justify-content:space-between;flex-wrap:wrap;padding:30px 0}
+@media(max-width:780px){.hero,.story,.tool,.cards{grid-template-columns:1fr;gap:24px}.hero{padding-top:30px}.stage{width:min(100%,440px);margin:auto}.story img{width:170px;order:2}section,article{padding:40px 0}header,nav{gap:14px;font-size:14px}.brand{font-size:20px}.cards{gap:12px}.cards>*{padding:22px}.cards a strong{margin-top:12px}article{font-size:17px}li{padding:20px 12px 20px 52px}li:before{left:10px;width:32px;line-height:32px}form{padding:14px}h3{font-size:22px}}
